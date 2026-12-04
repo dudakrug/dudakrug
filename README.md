@@ -20,16 +20,14 @@
 <p align="center"> <a href="https://www.linkedin.com/in/eduarda-krug-996743340/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a> <a href="mailto:dudakrugamaral@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a> </p>
 
 ## Stack
-<p align="left"> <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/> <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" alt="C"/> <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++"/> <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/> </p>
-
-## 📌 Projetos em destaque
-### Projeto_DetectorGolpes
-<p>Projeto feito com java para detectar possíveis golpes atráves de mensagens prontas.</p>
-<a href="https://github.com/dudakrug/Projeto_DetectorGolpes.git" target="_blank">Clique aqui para acessar o repositório</a>
-
-### Processador e Manipulador de Imagens BMP via JSON
-<p>Este projeto é uma ferramenta desenvolvida em C++ para a leitura, processamento e exportação de dados de imagens no formato BMP (24-bit) sem compressão</p>
-<a href="https://github.com/dudakrug/Projeto-editor-de-imagens.git" target="_blank">Clique aqui para acessar o repositório</a>
+<p align="left">
+  <img src="https://img.shields.io/badge/Java-040305?style=for-the-badge&logo=openjdk&logoColor=6D28D9" alt="Java" />
+  <img src="https://img.shields.io/badge/C-040305?style=for-the-badge&logo=c&logoColor=6D28D9" alt="C" />
+  <img src="https://img.shields.io/badge/C++-040305?style=for-the-badge&logo=c%2B%2B&logoColor=6D28D9" alt="C++" />
+  <img src="https://img.shields.io/badge/Git-040305?style=for-the-badge&logo=git&logoColor=6D28D9" alt="Git" />
+  <img src="https://img.shields.io/badge/Spring%20Boot-040305?style=for-the-badge&logo=springboot&logoColor=6D28D9" alt="Spring Boot" />
+  <img src="https://img.shields.io/badge/PostgreSQL-040305?style=for-the-badge&logo=postgresql&logoColor=6D28D9" alt="PostgreSQL" />
+</p>
 
 ## GitHub Stats:
 ![](https://github-readme-stats.shion.dev/api?username=dudakrug&theme=dark&hide_border=true&include_all_commits=false&count_private=false)<br/>
