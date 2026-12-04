@@ -17,10 +17,13 @@
 - Ensino Médio Técnico em Eletrônica [Formação 2028]
 - Residente na Residência Full Stack 5.0 (Instituto Eldorado + Petrobras) [Formação 2026]
 
-<p align="center"> <a href="https://www.linkedin.com/in/eduarda-krug-996743340/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a> <a href="mailto:dudakrugamaral@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a> </p>
+<p align="center"> 
+	<img src="https://img.shields.io/badge/LinkedIn-040305?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzZEMjhEOSI+PHBhdGggZD0iTTE5IDNoLTE0Yy0xLjEgMC0yIC45LTItMnYxNGMwIDEuMS45IDIgMiAyaDE0YzEuMSAwIDItLjkgMi0ydi0xNGMwLTEuMS0uOS0yLTItMnpNOCAxOWgtM3YtOWgzdjlabS0xLjUtMTAuM2MtMSAwLTEuOC0uOC0xLjgtMS44czAuOC0xLjggMS44LTEuOCAxLjguOCAxLjggMS44LS44IDEuOC0xLjggMS44ek0xOSAxOWgtM3YtNS42YzAtMS4zLS4zLTIuMi0xLjUtMi4yLTEuNSAwLTIuMSAxLTIuMyAyLS4xLjItLjEuMy0uMS41VjE5aC0zdi05aDIuOXYxLjNjLjQtLjcgMS4yLTEuNyAyLjktMS43IDIuMSAwIDMuNyAxLjQgMy43IDQuM1YxbnoiLz48L3N2Zz4=&logoColor=6D28D9" alt="LinkedIn" />
+	<img src="https://img.shields.io/badge/Gmail-040305?style=for-the-badge&logo=gmail&logoColor=6D28D9" alt="Gmail" />
+</p>
 
 ## Stack
-<p align="left">
+<p align="center">
   <img src="https://img.shields.io/badge/Java-040305?style=for-the-badge&logo=openjdk&logoColor=6D28D9" alt="Java" />
   <img src="https://img.shields.io/badge/C-040305?style=for-the-badge&logo=c&logoColor=6D28D9" alt="C" />
   <img src="https://img.shields.io/badge/C++-040305?style=for-the-badge&logo=c%2B%2B&logoColor=6D28D9" alt="C++" />
